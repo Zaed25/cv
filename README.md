@@ -1,56 +1,35 @@
-# Muhammad Zaid Al Nahhas - Portfolio
+# Muhammad Zaid Al Nahhas — Portfolio
 
-A modern, responsive portfolio website showcasing AI engineering projects, skills, and professional experience.
+Personal site: AI & product engineering on the main page, graphic design on its own page.
+Live at https://zaed25.github.io/cv/ (GitHub Pages, no build step).
 
-## 🚀 Live Demo
+## Pages
 
-Open `index.html` in any modern browser to view the portfolio locally.
+| File | What it is |
+|---|---|
+| `index.html` | Main portfolio: experience, AI systems, apps & products, academic work, skills, education |
+| `design.html` | Design work (identities, logos, event branding, thumbnails, social media) with filters |
+| `styles.css` | One stylesheet for both pages (design tokens at the top) |
+| `main.js` | Nav, reveal-on-scroll, lightbox, project-file viewer, YouTube facade, design filters, hero animation |
+| `index.legacy.html` | The previous version of the site, kept for reference — delete when no longer needed |
 
-## ✨ Features
+## Run locally
 
-- **Responsive Design** - Works on desktop, tablet, and mobile
-- **Interactive Project Cards** - Expandable details for each project
-- **File Viewer Modal** - View PDFs and Jupyter notebooks directly in-browser
-- **Screenshot Gallery** - Navigate through project screenshots with arrow keys
-- **Smooth Animations** - Reveal-on-scroll effects and micro-interactions
-
-## 📁 Project Structure
-
-```
-zaid portfolio/
-├── index.html              # Main portfolio page
-├── README.md               # This file
-└── assets/                 # Project files and media
-    ├── senior project - trust asset/
-    │   ├── Senior Report - TrustAsset.pdf
-    │   ├── TrustAsset recommendation final Presentation.pdf
-    │   ├── property_recommender_system.html
-    │   └── vehcile_recommendation_system.html
-    ├── junior project - sql mentor/
-    │   ├── Final Junior Report.pdf
-    │   ├── junior presentation.pdf
-    │   └── images/screen shots/
-    ├── computer vision/
-    ├── knowledge discovery (kdd)/
-    ├── neural network/
-    ├── dip/
-    ├── expert system/
-    └── networks applications design, VPN presentaion project/
+```bash
+python3 -m http.server 8765
 ```
 
-## 🛠️ Technologies
+Then open http://localhost:8765.
 
-- HTML5
-- CSS3 (with Tailwind CSS)
-- Vanilla JavaScript
-- No build step required
+## Editing content
 
-## 📧 Contact
+- **Project files** (PDFs, notebooks) for the "Report ↗" buttons: the `window.PROJECT_FILES` list at the bottom of `index.html`.
+- **App screenshots**: `assets/apps/`. Ishraqa still shows its icon — drop phone screenshots there and replace the `shots-placeholder` block.
+- **Design work**: `assets/design/` (WebP, max 1600px). Each project is a `<section class="project-block" data-cat="…">` in `design.html`; `data-cat` drives the filters.
+- Any element with `data-gallery="name"` opens in the lightbox, grouped by name.
 
-- **Email**: alnahhaszaed25@gmail.com
-- **LinkedIn**: [mhd-zaid-al-nahhas](https://www.linkedin.com/in/mhd-zaid-al-nahhas)
-- **GitHub**: [Zaed25](https://github.com/Zaed25)
+## Contact
 
-## 📄 License
-
-© 2026 Muhammad Zaid Al Nahhas. All Rights Reserved.
+- Email: alnahhaszaed25@gmail.com
+- LinkedIn: [mhd-zaid-al-nahhas](https://www.linkedin.com/in/mhd-zaid-al-nahhas)
+- GitHub: [Zaed25](https://github.com/Zaed25)
