@@ -24,7 +24,7 @@ Then open http://localhost:8765.
 ## Editing content
 
 - **Project files** (PDFs, notebooks) for the "Report ↗" buttons: the `window.PROJECT_FILES` list at the bottom of `index.html`.
-- **App screenshots**: `assets/apps/`. Ishraqa still shows its icon — drop phone screenshots there and replace the `shots-placeholder` block.
+- **App screenshots**: `assets/apps/`. Fartaʿu (فارتعوا) screenshots have private names blurred; the last three open only in the lightbox (`phone-extra`).
 - **Design work**: `assets/design/` (WebP, max 1600px). Each project is a `<section class="project-block" data-cat="…">` in `design.html`; `data-cat` drives the filters.
 - Any element with `data-gallery="name"` opens in the lightbox, grouped by name.
 

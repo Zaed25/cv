@@ -318,7 +318,7 @@ p { margin: 0; }
   display: flex; gap: 14px; align-items: center; justify-content: center; padding: 36px 24px; overflow: hidden;
 }
 .product-shots.daniaturk { background: radial-gradient(circle at 50% 30%, #6a0f17, #2a0609 70%); }
-.product-shots.ishraqa { background: radial-gradient(circle at 50% 30%, #0b5d73, #062a33 70%); }
+.product-shots.fartaou { background: radial-gradient(circle at 50% 30%, #0b5d73, #062a33 70%); }
 .phone {
   flex: 0 1 180px; border-radius: 22px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7); transition: transform 0.5s var(--ease); cursor: zoom-in; background: none; padding: 0;
@@ -543,3 +543,6 @@ dialog::backdrop { background: rgba(250, 250, 248, 0.96); backdrop-filter: blur(
   .method li { border-left: 0; border-top: 1px solid var(--line); }
   .method li:first-child { border-top: 0; }
 }
+
+.phone-extra { display: none; }
+@media (max-width: 640px) { .mini-grid[style] { grid-template-columns: 1fr !important; } }
