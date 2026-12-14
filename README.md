@@ -7,9 +7,10 @@ Live at https://zaed25.github.io/cv/ (GitHub Pages, no build step).
 
 | File | What it is |
 |---|---|
-| `index.html` | Main portfolio: experience, AI systems, apps & products, academic work, skills, education |
+| `index.html` | Main portfolio: experience, AI systems, apps & products, skills, education, academic work |
+| `films.html` | AI film production (brand films and short films), moved off the main page to keep it focused on engineering |
 | `design.html` | Design work (identities, logos, event branding, thumbnails, social media) with filters |
-| `styles.css` | One stylesheet for both pages (design tokens at the top) |
+| `styles.css` | One stylesheet for all pages (design tokens at the top) |
 | `main.js` | Nav, reveal-on-scroll, lightbox, project-file viewer, YouTube facade, design filters, hero animation |
 | `index.legacy.html` | The previous version of the site, kept for reference — delete when no longer needed |
 
